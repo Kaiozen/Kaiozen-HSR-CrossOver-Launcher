@@ -1,0 +1,22 @@
+name: Build macOS app
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test
+        run: |
+          chmod +x Scripts/BUILD-MAC-APP.command
+          ./Scripts/BUILD-MAC-APP.command
+      - name: Upload macOS build
+        uses: actions/upload-artifact@v4
+        with:
+          name: Kaiozen-HSR-CrossOver-Launcher-v0.1.9-macOS
+          path: dist/Kaiozen-HSR-CrossOver-Launcher-v0.1.9-macOS.zip
