@@ -56,6 +56,7 @@ That's it.
 - Applies the small WebView-related launch cleanup used by this setup.
 - Installs the helper used by **Prepare Launch**.
 - Does **not** install a background Star Rail watcher and does not pause, resume, or kill the game process.
+- Preserves anti cheat as long as its done correctly, hoyo approves this in the beta channels
 
 ## Prepare Launch
 
