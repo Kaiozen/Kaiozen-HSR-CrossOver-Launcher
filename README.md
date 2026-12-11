@@ -130,4 +130,4 @@ The Kaiozen launcher code is MIT licensed. Third-party projects keep their own l
 
 ## Disclaimer
 
-Recently approved by hoyo beta tester channels for crossover usage. DO NOT LEAK!
+Recently approved by hoyo beta tester channels for crossover usage, the boundary is "You can do anything as long as its for the purpose of making it run". DO NOT LEAK!
