@@ -89,18 +89,6 @@ If CrossOver, HoYoPlay, or Star Rail replaces the shortcut, press **Repair Launc
 
 If the game itself updates, the app may tell you to **Run Setup Again**.
 
-## ⚠️ Account risk / ban warning
-
-This is an **unofficial community tool**. It is not supported or approved by HoYoverse.
-
-Using Jadeite, compatibility workarounds, or the optional 120 FPS change may carry account risk. **Just because something does not seem to be a priority for HoYoverse right now does not mean it is allowed, safe, or impossible to ban for later.** Enforcement and policies can change.
-
-HoYoverse has publicly stated that certain unauthorized third-party tools are prohibited and that violations can result in penalties including account suspension or permanent bans. I cannot promise that this launcher is zero-risk.
-
-Use it only if you understand and accept that risk.
-
-Official reference: [Honkai: Star Rail Fair Gaming Declaration](https://www.hoyolab.com/article/17972156)
-
 ## Tested setup
 
 This project is aimed at **CrossOver Preview on macOS**, using **DirectX 11 + D3DMetal**. It was runtime-tested with the CrossOver Preview build available during development in August 2026.
